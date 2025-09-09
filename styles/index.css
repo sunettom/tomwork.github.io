@@ -1,0 +1,466 @@
+body{
+  margin:0px;
+  font-family:  "Prompt", sans-serif;
+  color:rgb(67, 67, 67);
+  margin-top:80px;
+}
+html {
+  scroll-behavior: smooth;
+}
+#section-introduction-profile,
+#section-my-experience,
+#section-about-me{
+  scroll-margin-top: 80px; /* ระยะห่างจาก navbarเลื่อนลงให้พอดีกับความสูงของnavbar ใช้เมื่อเรากำหนดnavbarเป็น positionfixed */
+}
+p{
+  margin:0px;
+}
+h1,h2,h3,h4{
+  margin:0px;
+}
+.content{
+  margin-left:auto;
+  margin-right:auto;
+}
+/*ปรับแต่ง nav-bar*/
+.nav-bar-page{
+  position: fixed;
+  top:0px;
+  left:0px;
+  right:0px;
+  height: 80px;
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding:0px 20px 0px 20px;
+  z-index:999;
+  background-color: orange;
+  box-shadow: 0 4px 4px -2px rgba(0,0,0,0.4);
+  
+}
+.nav-bar-menu ul{
+  display:flex;
+  font-size:24px;
+  list-style-type:none;
+  padding:0px;
+}
+.nav-bar-menu ul li{
+  padding:0px 17px 0px 17px;
+  cursor: pointer;
+}
+.nav-bar-menu ul li a{
+  text-decoration: none;
+  color:rgb(252, 250, 250);
+}
+.nav-bar-menu ul li a:hover{
+  color:rgb(83, 83, 83);
+}
+
+.burger-menu{
+  display:none;
+  
+}
+.nav-bar-toggle{
+  position: fixed;   /* ให้เมนูลอยอยู่กับที่ */
+  top: 80px;         /* ระยะห่างจากด้านบน (เช่น ความสูงของ navbar) */
+  left: 0;
+  width: 100%;
+  background-color: rgb(254, 186, 77);
+  font-size:24px;
+  z-index: 999;
+  max-height:0px; 
+  overflow: hidden;
+  transition: max-height ease 0.4s;
+}
+.toggleOnNav{
+  max-height: 100%; 
+  overflow:none;
+}
+.nav-bar-toggle ul{
+  padding:0px;
+  padding-left:30px;
+  padding-top:15px;
+  padding-bottom:15px;
+  margin:0px;
+ list-style-type:none;
+}
+.nav-bar-toggle ul li a{
+ text-decoration: none;
+ color:rgb(255, 255, 255);
+}
+.nav-bar-toggle ul li a:hover{
+color:rgb(83, 83, 83);
+}
+/*ปรับแต่ง nav-bar*/
+
+/*ปรับแต่ง โปรไฟล์*/
+.burger{
+  font-size:25px;
+  cursor: pointer;
+  color:white
+}
+.burger:hover{
+  color:rgb(83, 83, 83);
+}
+.first-name{
+  font-size:35px;
+  margin:0px;
+  margin-top:20px;
+  color:white
+}
+
+
+.introduction-profile{
+  position:relative;
+  display:flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content: space-around;
+  height:400px;
+  font-family: "Prompt", sans-serif;
+  padding-top:30px;
+  padding-bottom:30px;
+}
+.img-bg-profile{
+  position: absolute;
+  top:0px;
+  left:0px;
+  right:0px;
+  bottom:0px;
+  background-image: linear-gradient(to bottom,orange,black)
+  
+}
+.img-bg-profile img{
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  object-position: center;
+  opacity: 0.4;
+}
+.my-profile{
+  flex-direction: column; 
+  justify-content: center; 
+  text-align: center;
+}
+.img-profile{
+  width:300px;
+  height:300px;
+  object-fit:cover;
+  border-radius: 50%;
+  border:1px outset white;
+  border-width:5px;
+  padding:7px;
+}
+/*ปรับแต่ง โปรไฟล์*/
+
+/*ปรับแต่ง ทักษะของฉัน*/
+.my-skills-title{
+display:grid;
+grid-template-columns: 1fr 1fr;
+padding-top:40px;
+padding-bottom:40px;
+position: relative;
+padding-left:20px;
+padding-right:20px;
+}
+.my-h-1,.my-s-2{
+display:flex;
+flex-direction: column;
+}
+.my-h-1{
+  
+  padding-right:20px;
+}
+.my-s-2{
+  padding-left:20px;
+  
+}
+.description-skills{
+  display:flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+}
+.description-skills h1{
+  text-align: center;
+  margin-bottom:15px;
+}
+.card-description-details{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 15px;
+  column-gap: 15px;
+}
+.description-details{
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  font-size:17px;
+}
+.desc-img{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left:10px;
+  padding-right:10px;
+}
+.desc-img img{
+  width:50px;
+}
+.description-details ul{
+  list-style-type:square;
+
+}
+.card-description-s{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap:30px;
+   justify-items: center;
+}
+.card-s{
+  position:relative;
+  display:flex;
+  flex-direction: column;
+  width: 185px;
+  height:185px;
+  background-image:linear-gradient(to top,rgb(32, 113, 235), rgb(27, 26, 19));
+  border-radius: 50%;
+  text-align: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.card-s img{
+position: absolute;
+width: 100%;
+height: 100%;
+object-fit: cover;
+opacity: 0.4;
+}
+.card-s p{
+  overflow-wrap: break-word; 
+  word-wrap: break-word;
+  color:rgb(255, 255, 255);
+  font-weight: 300;
+  font-size:19px;
+  z-index:1;
+  padding:4px;
+}
+/*ปรับแต่ง ทักษะของฉัน*/
+
+/*ปรับแต่ง ประสบการณ์ทำงาน*/
+
+.my-experience,.about-me{
+  display:flex;
+  flex-direction:column;
+  height:auto;
+  padding:10px;
+  margin-bottom:40px;
+}
+.text-exp,.text-about-me{
+  margin-left:40px;
+  margin-bottom:40px;
+  font-size:40px;
+}
+.grid-template-ex{
+  display:grid;
+  grid-template-columns: repeat(2,550px);
+  justify-content: center;
+  row-gap: 100px;
+}
+.grid-template-ex div{
+  text-align: center;
+}
+.grid-template-ex h2{
+  text-align: center;
+  margin:0px;
+}
+.img-w-1{
+  width:320px;
+  height:220px;
+  object-fit: cover;
+}
+.trainee-work p{
+  font-size:18px;
+  text-align:start;
+  font-weight: bold;
+}
+.trainee-work .desc-t{
+  font-weight:400;
+}
+.trainee-work ul{
+  margin:0px;
+  text-align: start;
+  font-size:17px;
+}
+/*ปรับแต่ง ประสบการณ์ทำงาน*/
+
+/*ปรับแต่ง about*/
+.about-me{
+ display:flex;
+ flex-direction: column;
+}
+.info-my{
+  padding-left:80px;
+  padding-right:80px;
+}
+.info-private{
+  display:flex;
+  flex-direction: column;
+  font-size:17px;
+  margin-bottom:20px;
+}
+.info-private ul{
+  margin:0px;
+}
+.info-education{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top:15px;
+  row-gap: 30px;
+}
+.img-education{
+  text-align: center;
+}
+.img-education img{
+  width:250px;
+}
+.info-education p{
+  font-size:17px;
+}
+.info-of-education{
+  align-self: center;
+}
+
+/*ปรับแต่ง about*/
+
+/*ปรับแต่ง การติดต่อ*/
+.my-contact{
+  display:flex;
+  flex-direction: column;
+  border-top-width: 1px;
+  border-top-color:orange;
+  border-top-style:solid;
+  
+}
+.info-contact{
+  display:grid;
+  grid-template-columns: 50px auto 50%;
+  padding-top:25px;
+  padding-bottom:25px;
+  row-gap: 20px;
+  font-size: 17px;
+}
+.info-icon{
+  grid-area: 1/ 3 / span 3 / span 1;
+  /*row-start = 1 → เริ่มที่แถวที่ 1
+  column-start = 3 → เริ่มที่คอลัมน์ที่ 3
+
+  row-span = 3 → ยืดลง 3 แถว → ครอบคลุมแถว 1, 2, 3
+
+  column-span = 1 → ครอบคลุม 1 คอลัมน์ → คือคอลัมน์ 3
+  */
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+
+}
+.info-contact i{
+  font-size:20px;
+  align-self: center;
+  text-align: center;
+}
+.info-icon img{
+  width:40px;
+  align-self: center;
+}
+.icon-set{
+  padding-left:10px;
+  padding-right:10px;
+}
+.author{
+  text-align: center;
+  font-size:17px;
+  padding-top:10px;
+  padding-bottom:10px;
+  background-color:orange;
+  color:White;
+}
+/*ปรับแต่ง การติดต่อ*/
+@media(max-width:670px){
+  .nav-bar-menu{
+    display:none;
+  }
+  .nav-bar-page{
+    justify-content: right;
+  }
+  .burger-menu{
+    display:block;
+  }
+}
+@media(min-width:670px){
+  .toggleOnNav{
+    display:none;
+  }
+}
+@media(min-width:1700px){
+  .content{
+    width:1690px;
+  }
+}
+
+@media(max-width:1279px){
+  .card-description-s{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media(max-width:920px){
+  .card-description-s{
+    grid-template-columns: 1fr;
+  }
+}
+@media(max-width:990px){
+  .card-description-details{
+    grid-template-columns: 1fr;
+  }
+}
+@media(max-width:1180px){
+  .grid-template-ex{
+    grid-template-columns: 1fr;
+    row-gap: 50px;    
+  }
+  .item-order-1{
+    order:1;
+  }
+  .item-order-2{
+    order:2;
+  }
+  .item-order-3{
+    order:4;
+  }
+  .item-order-4{
+    order:3;
+  }
+}
+@media(max-width:995px){
+  .info-education{
+      grid-template-columns: 1fr;
+  }
+}
+@media(max-width:620px){
+ .desc-img img{
+  width:35px;
+}
+.description-details{
+  font-size:16px;
+}
+.info-icon{
+  grid-row: auto;
+  grid-column: auto;
+}
+.info-contact{
+   grid-template-columns: 50px 1fr ;
+}
+.my-skills-title{
+  grid-template-columns: 1fr;
+}
+}
